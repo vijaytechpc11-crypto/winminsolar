@@ -1,0 +1,13 @@
+
+Flask==3.0.0
+Flask-SQLAlchemy==3.1.1
+Flask-Login==0.6.3
+Werkzeug==3.0.1
+python-dotenv==1.0.0
+fpdf==1.7.2
+cryptography==41.0.0
+flask-wtf
+flask-limiter
+flask-talisman
+email_validator
+gunicorn
